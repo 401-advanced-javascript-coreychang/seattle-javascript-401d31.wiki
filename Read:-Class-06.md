@@ -4,7 +4,7 @@
 
 HTTP allows for communication between a variety of hosts and clients, and supports a mixture of network configurations.
 
-##Verbs
+## Verbs
 The request verbs are:
 
 * GET: fetch an existing resource. The URL contains all the necessary information the server needs to locate and return the resource.
