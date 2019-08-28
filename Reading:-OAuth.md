@@ -1,4 +1,4 @@
-# OAuth 2 Simplified ["https://aaronparecki.com/oauth-2-simplified/"]
+# OAuth 2 Simplified "https://aaronparecki.com/oauth-2-simplified/"
 ## Roles
 The Third-Party Application: "Client"
 The client is the application that is attempting to get access to the user's account. It needs to get permission from the user before it can do so.
