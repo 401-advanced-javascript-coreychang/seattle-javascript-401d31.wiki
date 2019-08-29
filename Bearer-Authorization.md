@@ -1,7 +1,7 @@
 # If you can decode JWT how are they secure?
 https://stackoverflow.com/questions/27301557/if-you-can-decode-jwt-how-are-they-secure
 
-# JWTs can be either signed, encrypted or both. If a token is signed, but not encrypted, everyone can read the contents of the token, but when you don't know the private key, you can't change it. Otherwise, the receiver will notice that the signature won't match anymore.
+### # JWTs can be either signed, encrypted or both. If a token is signed, but not encrypted, everyone can read the contents of the token, but when you don't know the private key, you can't change it. Otherwise, the receiver will notice that the signature won't match anymore.
 
 **this was a cool stack overflow post explaining why it is secure. **
 
